@@ -2,6 +2,13 @@
 
 All notable changes to patman. Generated from commit messages by git-cliff.
 
+## [1.1.1] - 2026-11-29
+
+### Bug fixes
+
+- Unlock session expires even if the machine slept
+- End an expired unlock session on first contact
+
 ## [1.1.0] - 2026-10-24
 
 ### Features
